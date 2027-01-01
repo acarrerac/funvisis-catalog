@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2027-01-01T07:05:08Z",
-  "rows": 25312,
+  "generated_utc": "2027-01-01T19:57:55Z",
+  "rows": 25316,
   "time_range": {
     "min": "2003-01-01T02:55:36.700Z",
-    "max": "2027-01-01T06:21:34.1Z"
+    "max": "2027-01-01T19:31:30.4Z"
   },
   "by_author": {
     "FUNV": 19671,
-    "FUNVISIS": 5641
+    "FUNVISIS": 5645
   },
   "source": "https://github.com/acarrerac/funvisis-catalog"
 }
